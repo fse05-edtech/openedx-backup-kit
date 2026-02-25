@@ -1,0 +1,10 @@
+# never commit backups
+*.tar.gz
+*.zip
+*.sql
+*.sql.gz
+*.archive
+*.archive.gz
+*.sha256
+/backups/
+/restore-openedx-*/
